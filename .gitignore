@@ -1,0 +1,39 @@
+# Python & Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+*.db
+*.sqlite3
+legal_rag.db
+chroma_db/
+uploads/
+backend/chroma_db/
+backend/uploads/
+backend/*.db
+
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+*.log
+npm-debug.log*
+
+# Secrets & Environment
+.env
+backend/.env
+frontend/.env
+.env.local
+.env.production
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

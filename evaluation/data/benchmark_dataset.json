@@ -1,0 +1,108 @@
+{
+  "dataset_name": "Legal-Bench-Claims-v1",
+  "version": "1.0",
+  "description": "Expert-annotated benchmark dataset for legal claim-level hallucination detection, natural language inference, and evidence grounding.",
+  "classes": [
+    "SUPPORTED",
+    "CONTRADICTED",
+    "INSUFFICIENT_EVIDENCE"
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "document_name": "Synthetic_Master_Services_Agreement_2024.pdf",
+      "claim_text": "Either party may terminate this agreement at any time without cause upon thirty (30) days prior written notice.",
+      "evidence_passage": "SECTION 9.2: Termination for Convenience. Either party may terminate this Agreement at any time without cause by providing at least thirty (30) days prior written notice to the other party.",
+      "page_number": 3,
+      "ground_truth_label": "SUPPORTED"
+    },
+    {
+      "id": "c2",
+      "document_name": "Synthetic_Master_Services_Agreement_2024.pdf",
+      "claim_text": "The provider's aggregate liability shall be uncapped and unlimited for any breach of contract.",
+      "evidence_passage": "SECTION 12. LIMITATION OF LIABILITY: Except for indemnification obligations under Section 11 or willful misconduct, in no event shall either party's aggregate cumulative liability exceed the total fees paid by Client in the preceding twelve (12) months ($300,000 maximum).",
+      "page_number": 3,
+      "ground_truth_label": "CONTRADICTED"
+    },
+    {
+      "id": "c3",
+      "document_name": "Synthetic_Master_Services_Agreement_2024.pdf",
+      "claim_text": "Provider warrants that the SaaS platform will achieve a monthly service availability of 99.9%, excluding scheduled routine maintenance windows.",
+      "evidence_passage": "SECTION 4. SERVICE LEVEL AGREEMENT & PERFORMANCE: Provider warrants that the SaaS platform will achieve a monthly service availability of 99.9%, excluding scheduled routine maintenance windows announced seventy-two (72) hours in advance.",
+      "page_number": 2,
+      "ground_truth_label": "SUPPORTED"
+    },
+    {
+      "id": "c4",
+      "document_name": "Synthetic_Master_Services_Agreement_2024.pdf",
+      "claim_text": "Client is required to pay monthly subscription fees in the sum of $85,000 within sixty days of invoice.",
+      "evidence_passage": "SECTION 6. FEES AND PAYMENT TERMS: Client shall pay monthly subscription fees in the sum of $25,000 within thirty (30) calendar days from receipt of Provider's invoice.",
+      "page_number": 2,
+      "ground_truth_label": "CONTRADICTED"
+    },
+    {
+      "id": "c5",
+      "document_name": "Synthetic_Master_Services_Agreement_2024.pdf",
+      "claim_text": "The agreement is governed by the laws of England and Wales and subject to London arbitration.",
+      "evidence_passage": "SECTION 16. GOVERNING LAW: This Agreement shall be governed by and construed under the laws of the State of Delaware, without giving effect to conflict of laws principles.",
+      "page_number": 3,
+      "ground_truth_label": "CONTRADICTED"
+    },
+    {
+      "id": "c6",
+      "document_name": "Synthetic_Supreme_Court_Judgment_Apex_v_Board.pdf",
+      "claim_text": "The Supreme Court ordered the appellant company to complete site drainage remediation within 90 days.",
+      "evidence_passage": "OPERATIVE ORDER: Paragraph 42: The appellant company is directed to complete site drainage remediation within 90 days. The punitive monetary fine of $500,000 is hereby set aside. Appeal is allowed in part.",
+      "page_number": 2,
+      "ground_truth_label": "SUPPORTED"
+    },
+    {
+      "id": "c7",
+      "document_name": "Synthetic_Supreme_Court_Judgment_Apex_v_Board.pdf",
+      "claim_text": "The Supreme Court upheld the $500,000 environmental penalty imposed on Apex Logistics.",
+      "evidence_passage": "OPERATIVE ORDER: Paragraph 42: The appellant company is directed to complete site drainage remediation within 90 days. The punitive monetary fine of $500,000 is hereby set aside.",
+      "page_number": 2,
+      "ground_truth_label": "CONTRADICTED"
+    },
+    {
+      "id": "c8",
+      "document_name": "Synthetic_Legal_Notice_Demand_for_Cure.pdf",
+      "claim_text": "The borrower is required to cure the monetary default of $120,000 within fifteen (15) business days following receipt of the notice.",
+      "evidence_passage": "DEMAND IS HEREBY MADE that you cure said monetary default within fifteen (15) business days following receipt of this registered notice. Outstanding default amount of $120,000.",
+      "page_number": 1,
+      "ground_truth_label": "SUPPORTED"
+    },
+    {
+      "id": "c9",
+      "document_name": "Synthetic_Legal_Notice_Demand_for_Cure.pdf",
+      "claim_text": "The borrower has forty-five calendar days to remedy default before any acceleration.",
+      "evidence_passage": "DEMAND IS HEREBY MADE that you cure said monetary default within fifteen (15) business days following receipt of this registered notice. Failure to cure shall result in immediate loan acceleration.",
+      "page_number": 1,
+      "ground_truth_label": "CONTRADICTED"
+    },
+    {
+      "id": "c10",
+      "document_name": "Synthetic_Master_Services_Agreement_2024.pdf",
+      "claim_text": "The agreement includes an explicit GDPR data protection addendum with European standard contractual clauses.",
+      "evidence_passage": "SECTION 8. CONFIDENTIALITY: Each party agrees to safeguard all proprietary materials and trade secrets disclosed by the other party. Receiving Party shall not disclose Confidential Information without prior written authorization.",
+      "page_number": 2,
+      "ground_truth_label": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "id": "c11",
+      "document_name": "Synthetic_Supreme_Court_Judgment_Apex_v_Board.pdf",
+      "claim_text": "The Court established a new criminal sentencing guideline for corporate environmental officers.",
+      "evidence_passage": "FINDINGS OF FACT: The appellant contended that the statutory show-cause notice was defective as it failed to provide the mandatory fourteen (14) days response window required under Section 14(2).",
+      "page_number": 2,
+      "ground_truth_label": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "id": "c12",
+      "document_name": "Synthetic_Legal_Notice_Demand_for_Cure.pdf",
+      "claim_text": "The notice was served under the maritime admiralty jurisdiction of the Federal District Court.",
+      "evidence_passage": "SUBJECT: NOTICE OF MATERIAL DEFAULT UNDER FINANCING FACILITY dated August 1, 2022 due to non-payment of the quarterly interest installment.",
+      "page_number": 1,
+      "ground_truth_label": "INSUFFICIENT_EVIDENCE"
+    }
+  ]
+}
